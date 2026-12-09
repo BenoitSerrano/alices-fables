@@ -1,0 +1,60 @@
+# Alice's Fables — boutique en ligne
+
+Boutique de l'illustratrice Alice (stickers, marque-pages, prints). Next.js (App Router) sur
+Vercel, catalogue géré par Alice dans **Stripe**, paiement Stripe Checkout, backend dans le client
+`alices-fables` de [multi-usage-api](../multi-usage-api).
+
+## Architecture
+
+| Rôle | Où |
+| --- | --- |
+| Catalogue (produits, photos, prix, variantes) | Dashboard Stripe d'Alice |
+| Pages publiques (statiques, régénérées) | ce projet (Vercel) |
+| Revalidation du catalogue | `src/app/api/revalidate` (webhook Stripe `product.*`, `price.*`) |
+| Paiement, notification de commande, admin, connexion | `multi-usage-api/src/clients/alices-fables` (Render) |
+| Pages éditoriales et légales | fichiers Markdown dans `content/` |
+
+Pas de base de données côté boutique : Stripe fait foi. La boutique dépend du serveur Render pour
+encaisser (choix assumé, module isolé et extractible).
+
+## Gérer le catalogue (pour Alice, dans Stripe)
+
+- **Produit visible** = produit actif avec au moins un prix actif, ponctuel, en EUR.
+  Archiver le produit le retire du site (pas de gestion de stock).
+- **Photos** : champ images du produit (8 max), la première sert de vignette.
+- **Variantes** : plusieurs prix sur le même produit ; le *nickname* du prix sert de libellé (« A5 », « A4 »).
+- **Métadonnées** :
+  - `categorie` : `stickers`, `marque-pages` ou `prints` (sinon « Autres trésors ») ;
+  - `details` (facultatif) : ligne de caractéristiques, ex. `Vinyle mat · 5,5 × 7,7 cm` ;
+  - `slug` (facultatif) : adresse de la page, sinon tirée du nom.
+- **Frais de port** : *shipping rates* actifs (forfait France, forfait UE ; 5 max).
+
+Les modifications apparaissent sur le site en quelques secondes (webhook), au plus tard en 1 h.
+
+## Développement
+
+```bash
+npm install
+cp .env.example .env.local   # sans STRIPE_SECRET_KEY : catalogue de démonstration
+npm run dev
+npm test                     # Vitest : mapping catalogue, panier, webhook
+npm run typecheck
+```
+
+Sans clé Stripe, le site affiche `src/lib/catalogue/demo.ts` (photos dans `public/maquette/`).
+
+## Mise en production (à faire)
+
+1. Compte Stripe au nom d'Alice : créer une clé **restreinte** (Products: read, Prices: read)
+   → `STRIPE_SECRET_KEY` sur Vercel.
+2. Webhook Stripe → `https://<domaine>/api/revalidate`, événements `product.*` et `price.*`
+   → `STRIPE_REVALIDATE_WEBHOOK_SECRET`.
+3. Côté API : suivre la section alices-fables du README de multi-usage-api (Supabase, Brevo,
+   webhook de commande, shipping rates) et ajouter le domaine final au CORS.
+4. `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_API_URL` sur Vercel ; activer Web Analytics.
+5. Compléter les passages surlignés (`a-completer`) et les `TODO(Alice)` :
+   `grep -rn "a-completer\|TODO(Alice)" content src`.
+6. Faire relire CGV, mentions légales et page données personnelles ; choisir un médiateur de la
+   consommation.
+7. Remplacer les décors SVG provisoires (`src/components/Decor.tsx`) par les aquarelles scannées
+   d'Alice, et les photos de `public/maquette/`.

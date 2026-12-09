@@ -1,0 +1,59 @@
+.boutique {
+    padding-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.entete {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.entete h1 {
+    margin-bottom: 0.2rem;
+}
+
+.lavis {
+    position: absolute;
+    z-index: -1;
+    width: 18rem;
+    top: -5rem;
+    left: -5rem;
+    opacity: 0.6;
+}
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2.2rem;
+}
+
+.filtre {
+    padding: 0.3rem 1rem;
+    border: 2px solid var(--encre);
+    border-radius: 999px;
+    background: var(--papier-clair);
+    color: var(--encre);
+    font-family: var(--police-titre);
+    font-size: 1.25rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.filtre:hover {
+    color: var(--encre);
+    background: var(--lavande-pale);
+}
+
+.actif {
+    background: var(--ocre);
+}
+
+.actif:hover {
+    background: var(--ocre);
+}
+
+.vide {
+    padding: 3rem 0;
+    text-align: center;
+    font-size: 1.2rem;
+}

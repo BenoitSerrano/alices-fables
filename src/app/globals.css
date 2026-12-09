@@ -1,0 +1,286 @@
+/* Design tokens Alice's Fables : papier aquarelle, encre sépia, automne et merveilleux. */
+:root {
+    --papier: #f6efe3;
+    --papier-clair: #fbf7ef;
+    --papier-fonce: #ece1cf;
+    --encre: #4a3426;
+    --encre-douce: #7a6352;
+    --citrouille: #d9792b;
+    --citrouille-fonce: #b85f1a;
+    --brique: #a63f2e;
+    --ocre: #d6a84a;
+    --sauge: #8a9a6b;
+    --lavande: #8c7ba8;
+    --lavande-pale: #e4dcef;
+
+    --police-titre: var(--font-titre), 'Comic Sans MS', cursive;
+    --police-texte: var(--font-fraunces), Georgia, serif;
+
+    --rayon: 18px;
+    --rayon-petit: 10px;
+    --ombre: 0 2px 0 rgba(74, 52, 38, 0.08), 0 10px 30px -12px rgba(74, 52, 38, 0.25);
+    --largeur: 1180px;
+
+    /* Grain de papier (bruit fractal), en attendant un scan de papier aquarelle d'Alice. */
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.29 0 0 0 0 0.2 0 0 0 0 0.15 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    overflow-x: clip;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--papier);
+    background-image: var(--grain);
+    color: var(--encre);
+    font-family: var(--police-texte);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-variation-settings:
+        'SOFT' 100,
+        'WONK' 0;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--police-titre);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0 0 0.5em;
+    letter-spacing: 0.01em;
+}
+
+h1 {
+    font-size: clamp(2.6rem, 6vw, 4rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+p {
+    margin: 0 0 1em;
+}
+
+a {
+    color: var(--brique);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--citrouille-fonce);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+:focus-visible {
+    outline: 3px dashed var(--lavande);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+::selection {
+    background: var(--ocre);
+    color: var(--encre);
+}
+
+.conteneur {
+    width: 100%;
+    max-width: var(--largeur);
+    margin: 0 auto;
+    padding: 0 clamp(1rem, 4vw, 2rem);
+}
+
+.visuellement-cache {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* Boutons : formes légèrement irrégulières, comme découpées à la main. */
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    padding: 0.7em 1.5em;
+    border: 2px solid var(--encre);
+    border-radius: 255px 25px 225px 25px / 25px 225px 25px 255px;
+    background: var(--citrouille);
+    color: var(--papier-clair);
+    font-family: var(--police-titre);
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1.1;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--encre);
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease;
+}
+
+.bouton:hover {
+    color: var(--papier-clair);
+    background: var(--citrouille-fonce);
+    transform: translate(-1px, -1px) rotate(-0.5deg);
+    box-shadow: 4px 4px 0 var(--encre);
+}
+
+.bouton:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--encre);
+}
+
+.bouton:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.bouton-secondaire {
+    background: var(--papier-clair);
+    color: var(--encre);
+}
+
+.bouton-secondaire:hover {
+    background: var(--lavande-pale);
+    color: var(--encre);
+}
+
+.bouton-lavande {
+    background: var(--lavande);
+}
+
+.bouton-lavande:hover {
+    background: #75649a;
+}
+
+.champ {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 2px solid var(--encre-douce);
+    border-radius: var(--rayon-petit);
+    background: var(--papier-clair);
+    color: var(--encre);
+    font: inherit;
+}
+
+.champ:focus {
+    border-color: var(--lavande);
+    outline: none;
+}
+
+/* Texte long (pages Markdown : FAQ, CGV…) */
+.prose {
+    max-width: 72ch;
+}
+
+.prose h2 {
+    margin-top: 1.6em;
+    font-size: 2rem;
+}
+
+.prose h3 {
+    margin-top: 1.3em;
+}
+
+.prose ul,
+.prose ol {
+    padding-left: 1.3em;
+}
+
+.prose li {
+    margin-bottom: 0.35em;
+}
+
+.prose li::marker {
+    color: var(--citrouille);
+}
+
+.prose blockquote {
+    margin: 1.5em 0;
+    padding: 0.8em 1.2em;
+    border-left: 4px solid var(--ocre);
+    background: var(--papier-clair);
+    border-radius: 0 var(--rayon-petit) var(--rayon-petit) 0;
+}
+
+.prose hr {
+    border: none;
+    height: 14px;
+    margin: 2em 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='14'%3E%3Cpath d='M2 7 Q 15 0 30 7 T 58 7' fill='none' stroke='%23d6a84a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+        center / 60px 14px repeat-x;
+}
+
+.a-completer {
+    background: #f9e3b0;
+    padding: 0 0.3em;
+    border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    font-size: 0.92rem;
+}
+
+.prose th,
+.prose td {
+    padding: 0.6em 0.8em;
+    border: 1px solid rgba(74, 52, 38, 0.2);
+    text-align: left;
+    vertical-align: top;
+}
+
+.prose th {
+    background: var(--papier-fonce);
+}
+
+@media (max-width: 700px) {
+    .prose table {
+        display: block;
+        overflow-x: auto;
+    }
+}

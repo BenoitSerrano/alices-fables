@@ -1,0 +1,77 @@
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+    gap: clamp(1rem, 3vw, 2.2rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.carte {
+    display: block;
+    padding: 0.7rem 0.7rem 1rem;
+    background: var(--papier-clair);
+    border-radius: 6px;
+    box-shadow: var(--ombre);
+    color: var(--encre);
+    text-decoration: none;
+    transform: rotate(var(--rotation, 0deg));
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.carte:hover {
+    color: var(--encre);
+    transform: rotate(0deg) translateY(-4px);
+    box-shadow:
+        0 2px 0 rgba(74, 52, 38, 0.08),
+        0 18px 36px -14px rgba(74, 52, 38, 0.35);
+}
+
+.photo {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 3px;
+    background: var(--papier-fonce);
+}
+
+.image {
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.carte:hover .image {
+    transform: scale(1.04);
+}
+
+.sansPhoto {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    font-size: 3rem;
+}
+
+.texte {
+    display: grid;
+    gap: 0.1rem;
+    padding: 0.8rem 0.3rem 0;
+}
+
+.categorie {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sauge);
+}
+
+.nom {
+    margin: 0;
+    font-size: 1.45rem;
+}
+
+.prix {
+    font-weight: 600;
+    color: var(--brique);
+}

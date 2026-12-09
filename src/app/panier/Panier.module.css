@@ -1,0 +1,138 @@
+.panier {
+    display: grid;
+    grid-template-columns: 1fr 20rem;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.lignes {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ligne {
+    display: grid;
+    grid-template-columns: 6rem 1fr auto auto auto;
+    gap: 1rem;
+    align-items: center;
+    padding: 0.8rem;
+    background: var(--papier-clair);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+.photo {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: var(--rayon-petit);
+    overflow: hidden;
+    background: var(--papier-fonce);
+}
+
+.image {
+    object-fit: cover;
+}
+
+.infos {
+    display: grid;
+}
+
+.nom {
+    font-family: var(--police-titre);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--encre);
+    text-decoration: none;
+}
+
+.variante {
+    color: var(--sauge);
+    font-size: 0.9rem;
+}
+
+.quantite {
+    width: 4.8rem;
+}
+
+.total {
+    font-weight: 600;
+    min-width: 5rem;
+    text-align: right;
+}
+
+.retirer {
+    width: 2.2rem;
+    height: 2.2rem;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--encre-douce);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.retirer:hover {
+    background: rgba(166, 63, 46, 0.12);
+    color: var(--brique);
+}
+
+.recap {
+    position: sticky;
+    top: 1.5rem;
+    display: grid;
+    gap: 0.8rem;
+    padding: 1.5rem;
+    background: var(--lavande-pale);
+    border-radius: 30px 10px 36px 12px;
+}
+
+.sousTotal {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: 1.6rem;
+}
+
+.note {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--encre-douce);
+}
+
+.erreur {
+    margin: 0;
+    color: var(--brique);
+    font-weight: 600;
+}
+
+.vide {
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.videEmoji {
+    font-size: 4rem;
+    margin: 0;
+}
+
+@media (max-width: 860px) {
+    .panier {
+        grid-template-columns: 1fr;
+    }
+
+    .ligne {
+        grid-template-columns: 4.5rem 1fr auto;
+    }
+
+    .total {
+        display: none;
+    }
+
+    .quantite {
+        grid-column: 2;
+    }
+}

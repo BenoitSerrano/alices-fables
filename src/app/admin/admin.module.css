@@ -1,0 +1,175 @@
+.connexion {
+    display: grid;
+    gap: 1rem;
+    max-width: 26rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--papier-clair);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+.connexion h1 {
+    margin: 0;
+}
+
+.champ {
+    display: grid;
+    gap: 0.3rem;
+    font-weight: 600;
+}
+
+.code {
+    letter-spacing: 0.5em;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.aide {
+    margin: 0;
+    color: var(--encre-douce);
+    font-size: 0.95rem;
+}
+
+.erreur {
+    margin: 0;
+    color: var(--brique);
+    font-weight: 600;
+}
+
+.lienBouton {
+    border: none;
+    background: none;
+    color: var(--brique);
+    text-decoration: underline;
+    font: inherit;
+    cursor: pointer;
+}
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.entete h1 {
+    margin: 0;
+}
+
+.onglets {
+    display: inline-flex;
+    margin-bottom: 1.5rem;
+    border: 2px solid var(--encre);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.onglets button {
+    padding: 0.4rem 1.2rem;
+    border: none;
+    background: var(--papier-clair);
+    color: var(--encre);
+    font-family: var(--police-titre);
+    font-size: 1.2rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.onglets button[aria-pressed='true'] {
+    background: var(--ocre);
+}
+
+.commandes {
+    display: grid;
+    gap: 1.2rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.commande {
+    padding: 1.2rem 1.4rem;
+    background: var(--papier-clair);
+    border-left: 6px solid var(--citrouille);
+    border-radius: var(--rayon-petit);
+    box-shadow: var(--ombre);
+}
+
+.expediee {
+    border-left-color: var(--sauge);
+    opacity: 0.85;
+}
+
+.commandeEntete {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    color: var(--encre-douce);
+}
+
+.commandeEntete h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: var(--encre);
+}
+
+.commandeCorps {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    margin: 0.8rem 0;
+}
+
+.articles {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.articles li {
+    display: flex;
+    gap: 0.4rem;
+    padding: 0.2rem 0;
+    border-bottom: 1px dashed rgba(74, 52, 38, 0.15);
+}
+
+.articles li span {
+    margin-left: auto;
+}
+
+.totalCommande {
+    font-weight: 400;
+}
+
+.adresse {
+    font-style: normal;
+    line-height: 1.5;
+}
+
+.statut {
+    margin: 0;
+    font-weight: 600;
+}
+
+.expedition {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.8rem;
+}
+
+.expedition .champ {
+    flex: 1;
+    min-width: 11rem;
+}
+
+@media (max-width: 700px) {
+    .commandeCorps {
+        grid-template-columns: 1fr;
+    }
+}

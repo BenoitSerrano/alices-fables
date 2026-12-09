@@ -1,0 +1,68 @@
+.formulaire {
+    margin-top: 1rem;
+}
+
+.prix {
+    margin: 0 0 1rem;
+    font-family: var(--police-titre);
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: var(--brique);
+}
+
+.variantes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0 0 1.2rem;
+    padding: 0;
+    border: none;
+}
+
+.variantes legend {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.variante {
+    padding: 0.45rem 1rem;
+    border: 2px solid var(--encre-douce);
+    border-radius: 999px;
+    background: var(--papier-clair);
+    cursor: pointer;
+}
+
+.variante:has(:focus-visible) {
+    outline: 3px dashed var(--lavande);
+    outline-offset: 3px;
+}
+
+.choisie {
+    border-color: var(--encre);
+    background: var(--ocre);
+    font-weight: 600;
+}
+
+.ligne {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.quantite {
+    display: grid;
+    gap: 0.3rem;
+    width: 6.5rem;
+    font-weight: 600;
+}
+
+.ajouter {
+    flex: 1;
+    min-width: 14rem;
+}
+
+.confirmation {
+    min-height: 1.6em;
+    margin: 0.8rem 0 0;
+}

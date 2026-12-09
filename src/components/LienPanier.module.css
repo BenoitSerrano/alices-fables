@@ -1,0 +1,38 @@
+.panier {
+    position: relative;
+    display: inline-flex;
+    width: 3rem;
+    height: 3rem;
+    align-items: center;
+    justify-content: center;
+    color: var(--encre);
+    border-radius: 50%;
+}
+
+.panier:hover {
+    color: var(--brique);
+    background: rgba(214, 168, 74, 0.18);
+}
+
+.icone {
+    width: 2rem;
+    height: 2rem;
+}
+
+.pastille {
+    position: absolute;
+    top: 0;
+    right: -0.1rem;
+    min-width: 1.4rem;
+    height: 1.4rem;
+    padding: 0 0.3rem;
+    display: grid;
+    place-items: center;
+    background: var(--brique);
+    color: var(--papier-clair);
+    border-radius: 999px;
+    font-family: var(--police-titre);
+    font-weight: 400;
+    font-size: 0.95rem;
+    line-height: 1;
+}

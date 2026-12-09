@@ -1,0 +1,62 @@
+.ariane {
+    padding: 1.5rem 0 1rem;
+    font-size: 0.95rem;
+    color: var(--encre-douce);
+}
+
+.ariane a {
+    color: var(--encre-douce);
+}
+
+.produit {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    align-items: start;
+}
+
+.infos {
+    position: sticky;
+    top: 1.5rem;
+}
+
+.nom {
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    margin-bottom: 0.2rem;
+}
+
+.details {
+    color: var(--sauge);
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+}
+
+.description {
+    margin-top: 1.8rem;
+}
+
+.rassurance {
+    display: grid;
+    gap: 0.4rem;
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.2rem;
+    list-style: none;
+    background: var(--papier-clair);
+    border: 2px dashed rgba(74, 52, 38, 0.25);
+    border-radius: var(--rayon);
+    font-size: 0.95rem;
+}
+
+.lies {
+    padding-top: 4rem;
+}
+
+@media (max-width: 860px) {
+    .produit {
+        grid-template-columns: 1fr;
+    }
+
+    .infos {
+        position: static;
+    }
+}
