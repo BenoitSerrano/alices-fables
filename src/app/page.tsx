@@ -13,7 +13,6 @@ export default async function Accueil() {
         <>
             <section className={`conteneur ${styles.hero}`}>
                 <div className={styles.heroTexte}>
-                    <Lavis couleur="cacao" className={styles.heroLavis} graine={7} />
                     <p className={styles.surtitre}>Il était une fois…</p>
                     <h1>
                         des petites choses

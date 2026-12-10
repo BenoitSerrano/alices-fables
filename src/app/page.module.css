@@ -11,14 +11,6 @@
     position: relative;
 }
 
-.heroLavis {
-    position: absolute;
-    z-index: -1;
-    width: 130%;
-    top: -25%;
-    left: -20%;
-    opacity: 0.7;
-}
 
 .surtitre {
     margin-bottom: 0.3rem;

@@ -3,11 +3,3 @@
     padding-top: clamp(1.5rem, 4vw, 3rem);
 }
 
-.lavis {
-    position: absolute;
-    z-index: -1;
-    width: 16rem;
-    top: -3rem;
-    left: -4rem;
-    opacity: 0.55;
-}

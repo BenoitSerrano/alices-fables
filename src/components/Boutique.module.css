@@ -11,14 +11,6 @@
     margin-bottom: 0.2rem;
 }
 
-.lavis {
-    position: absolute;
-    z-index: -1;
-    width: 18rem;
-    top: -5rem;
-    left: -5rem;
-    opacity: 0.6;
-}
 
 .filtres {
     display: flex;
