@@ -11,7 +11,7 @@ Le site est édité par <span class="a-completer">Prénom Nom</span>, entreprene
 
 - Adresse : <span class="a-completer">adresse postale (ou adresse de domiciliation)</span>
 - SIRET : <span class="a-completer">000 000 000 00000</span>
-- E-mail : <span class="a-completer">contact@alicesfables.fr</span>
+- E-mail : <span class="a-completer">alicesfables@gmail.com</span>
 - Téléphone : <span class="a-completer">numéro de téléphone</span>
 - TVA non applicable, art. 293 B du CGI.
 

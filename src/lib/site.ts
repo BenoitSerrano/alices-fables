@@ -8,7 +8,7 @@ const SITE = {
     bandeau:
         'Commandes préparées à la main sous 1 à 5 jours ouvrés · Livraison en France et dans l’UE',
     // TODO(Alice) : adresse e-mail de contact publique.
-    emailContact: 'contact@alicesfables.fr',
+    emailContact: 'alicesfables@gmail.com',
     liens: {
         instagram: 'https://www.instagram.com/alices_fables/',
         tiktok: 'https://www.tiktok.com/@alice_elysian',

@@ -5,7 +5,7 @@ description: Conditions de vente de la boutique en ligne Alice’s Fables.
 
 <!-- Modèle à faire relire avant la mise en production. Passages surlignés : à compléter. -->
 
-*Dernière mise à jour : <span class="a-completer">date</span>*
+_Dernière mise à jour : <span class="a-completer">date</span>_
 
 ## 1. Objet et vendeuse
 
@@ -14,7 +14,7 @@ site **Alice’s Fables** par un consommateur (ci-après « le Client ») auprè
 <span class="a-completer">Prénom Nom</span>, entrepreneuse individuelle, SIRET
 <span class="a-completer">000 000 000 00000</span>, domiciliée
 <span class="a-completer">adresse</span>, joignable à l’adresse
-<span class="a-completer">contact@alicesfables.fr</span> (ci-après « la Vendeuse »).
+<span class="a-completer">alicesfables@gmail.com</span> (ci-après « la Vendeuse »).
 
 Toute commande implique l’acceptation sans réserve des présentes CGV, accessibles à tout moment
 sur le site.
@@ -73,7 +73,7 @@ d’un délai de **14 jours** à compter de la réception des produits pour exer
 rétractation, sans avoir à motiver sa décision.
 
 Pour l’exercer, le Client informe la Vendeuse de sa décision par une déclaration dénuée
-d’ambiguïté (par exemple par e-mail à <span class="a-completer">contact@alicesfables.fr</span>),
+d’ambiguïté (par exemple par e-mail à <span class="a-completer">alicesfables@gmail.com</span>),
 ou au moyen du formulaire ci-dessous. Il renvoie ensuite les produits, neufs et dans leur état
 d’origine, au plus tard 14 jours après avoir communiqué sa décision, à l’adresse
 <span class="a-completer">adresse de retour</span>. **Les frais de retour sont à la charge du
@@ -133,7 +133,7 @@ suivants du Code civil).
 > bien est conservé ou à un remboursement intégral contre restitution du bien.
 
 Pour toute réclamation, le Client contacte la Vendeuse à l’adresse
-<span class="a-completer">contact@alicesfables.fr</span>.
+<span class="a-completer">alicesfables@gmail.com</span>.
 
 ## 9. Propriété intellectuelle
 

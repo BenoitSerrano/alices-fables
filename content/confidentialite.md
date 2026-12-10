@@ -8,15 +8,15 @@ description: Comment Alice’s Fables collecte et protège vos données.
 ## Responsable du traitement
 
 <span class="a-completer">Prénom Nom</span>, entrepreneuse individuelle exerçant sous le nom
-Alice’s Fables — <span class="a-completer">contact@alicesfables.fr</span>.
+Alice’s Fables — <span class="a-completer">alicesfables@gmail.com</span>.
 
 ## Données collectées et finalités
 
-| Données | Finalité | Base légale | Durée de conservation |
-| --- | --- | --- | --- |
+| Données                                                  | Finalité                                                                                  | Base légale          | Durée de conservation                                                                                                   |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Nom, e-mail, adresse de livraison, détail de la commande | Traiter et expédier la commande, vous informer de son envoi, gérer le service après-vente | Exécution du contrat | Durée de la relation commerciale, puis archivage 10 ans pour les pièces comptables (art. L. 123-22 du Code de commerce) |
-| Données de paiement | Paiement sécurisé | Exécution du contrat | Traitées uniquement par Stripe, jamais par Alice’s Fables |
-| Statistiques de visite anonymes | Mesurer l’audience du site | Intérêt légitime | Données agrégées, sans cookie ni identifiant personnel |
+| Données de paiement                                      | Paiement sécurisé                                                                         | Exécution du contrat | Traitées uniquement par Stripe, jamais par Alice’s Fables                                                               |
+| Statistiques de visite anonymes                          | Mesurer l’audience du site                                                                | Intérêt légitime     | Données agrégées, sans cookie ni identifiant personnel                                                                  |
 
 Aucune donnée n’est vendue ni utilisée à des fins publicitaires. Aucune newsletter n’est envoyée
 sans votre accord.
@@ -47,7 +47,7 @@ lutte contre la fraude.
 
 Conformément au RGPD et à la loi « Informatique et Libertés », vous disposez d’un droit d’accès,
 de rectification, d’effacement, de limitation, d’opposition et de portabilité de vos données.
-Pour les exercer, écrivez à <span class="a-completer">contact@alicesfables.fr</span>.
+Pour les exercer, écrivez à <span class="a-completer">alicesfables@gmail.com</span>.
 
 Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez
 adresser une réclamation à la [CNIL](https://www.cnil.fr).

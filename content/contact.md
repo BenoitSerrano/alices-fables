@@ -6,7 +6,7 @@ description: Une question, une commande, une collaboration ? Écrivez à Alice.
 Une question sur une commande, une envie de collaboration ou simplement un petit mot ? Je lis
 tous les messages et réponds généralement sous 48 heures (hors week-end). ☕
 
-**Par e-mail :** [contact@alicesfables.fr](mailto:contact@alicesfables.fr)
+**Par e-mail :** [alicesfables@gmail.com](mailto:alicesfables@gmail.com)
 <span class="a-completer">(adresse à confirmer)</span>
 
 **Sur les réseaux :**
