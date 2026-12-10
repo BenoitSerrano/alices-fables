@@ -35,6 +35,7 @@ function mapperCatalogue(products: Stripe.Product[], prices: Stripe.Price[]): pr
             description: product.description?.trim() || null,
             details: product.metadata.details?.trim() || null,
             categorie: lireCategorie(product.metadata.categorie),
+            personnalisation: product.metadata.personnalisation?.trim() || null,
             images: product.images,
             variantes,
             creeLe: product.created,

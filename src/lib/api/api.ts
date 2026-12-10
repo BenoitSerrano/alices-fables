@@ -83,6 +83,8 @@ type commandeType = {
     fraisDePort: number;
     total: number;
     paymentStatus: string;
+    // Champ « Précisions » saisi au paiement (choix des stickers…).
+    precisions: string | null;
     expedition: {
         expedieeLe: string;
         numeroSuivi: string | null;

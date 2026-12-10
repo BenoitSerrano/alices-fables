@@ -178,6 +178,11 @@ function CarteCommande(props: { commande: commandeType; surMiseAJour: (c: comman
                         Total <span>{formaterPrix(commande.total)}</span>
                     </li>
                 </ul>
+                {commande.precisions && (
+                    <p className={styles.precisions}>
+                        <strong>Précisions du client :</strong> {commande.precisions}
+                    </p>
+                )}
                 <address className={styles.adresse}>
                     {adresse ? (
                         <>

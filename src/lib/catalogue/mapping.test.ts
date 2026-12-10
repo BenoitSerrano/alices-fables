@@ -41,6 +41,7 @@ describe('mapperCatalogue', () => {
         );
         expect(p.categorie).toBe('prints');
         expect(p.details).toBe('Papier 300 g');
+        expect(p.personnalisation).toBeNull();
         expect(p.variantes).toEqual([
             { priceId: 'price_a5', libelle: 'A5', montant: 1200 },
             { priceId: 'price_a4', libelle: 'A4', montant: 1800 },
@@ -84,6 +85,14 @@ describe('mapperCatalogue', () => {
         );
         expect(p.slug).toBe('court');
     });
+});
+
+it('lit la consigne de personnalisation', () => {
+    const [p] = mapperCatalogue(
+        [produit('prod_1', { metadata: { personnalisation: ' Précisez vos stickers ' } })],
+        [prix('p', 'prod_1')],
+    );
+    expect(p.personnalisation).toBe('Précisez vos stickers');
 });
 
 describe('lireCategorie', () => {

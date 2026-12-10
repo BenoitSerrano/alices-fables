@@ -7,7 +7,8 @@
         "build": "next build",
         "start": "next start",
         "typecheck": "tsc --noEmit",
-        "test": "vitest run"
+        "test": "vitest run",
+        "import:etsy": "node scripts/import-etsy/import-etsy.ts"
     },
     "dependencies": {
         "@vercel/analytics": "^2.0.1",
@@ -23,6 +24,7 @@
         "@types/node": "^26.6.11",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
+        "csv-parse": "^7.0.3",
         "typescript": "^7.0.2",
         "vitest": "^5.1.2"
     }

@@ -18,6 +18,10 @@ type produitType = {
     // Ligne de caractéristiques (métadonnée Stripe `details`), ex. « Vinyle mat · 5,5 × 7,7 cm ».
     details: string | null;
     categorie: categorieType;
+    // Consigne affichée sur la page produit quand le client doit préciser son choix (métadonnée
+    // Stripe `personnalisation`, ex. « Précisez quels stickers vous souhaitez »). Un champ
+    // « Précisions » est alors ajouté à la page de paiement.
+    personnalisation: string | null;
     images: string[];
     // Triées par montant croissant, au moins une.
     variantes: varianteType[];

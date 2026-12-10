@@ -59,6 +59,10 @@ function FormulaireAchat(props: { produit: produitType }) {
                 </fieldset>
             )}
 
+            {produit.personnalisation && (
+                <p className={styles.personnalisation}>✍️ {produit.personnalisation}</p>
+            )}
+
             <div className={styles.ligne}>
                 <label className={styles.quantite}>
                     <span>Quantité</span>

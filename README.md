@@ -29,7 +29,26 @@ encaisser (choix assumé, module isolé et extractible).
   - `slug` (facultatif) : adresse de la page, sinon tirée du nom.
 - **Frais de port** : *shipping rates* actifs (forfait France, forfait UE ; 5 max).
 
+- `personnalisation` (facultatif) : consigne affichée sur la page produit quand le client doit
+  préciser son choix (ex. stickers d'un lot) ; un champ « Précisions » est alors ajouté au
+  paiement, et son contenu apparaît dans l'e-mail de commande et dans `/admin/commandes`.
+
 Les modifications apparaissent sur le site en quelques secondes (webhook), au plus tard en 1 h.
+
+## Import depuis Etsy
+
+Voir [scripts/import-etsy/README.md](scripts/import-etsy/README.md) : 15 annonces prêtes.
+
+> ⚠️ **Avant la mise en production** :
+> - les variantes ont toutes reçu le prix Etsy de base de leur annonce (le CSV Etsy ne donne pas
+>   le prix de chaque variante) : corriger dans Stripe (ex. « Les 58 autocollants » à 2,50 €, A4 au
+>   prix de l'A6) ;
+> - les photos pointent vers Etsy (`i.etsystatic.com`) : les remplacer depuis le dashboard Stripe.
+
+> ⚠️ **À trancher par Alice avant la mise en production** : trois annonces sont du fan art
+> (Princesse Mononoké, Animal Crossing ×2). Sur son propre site, Alice est directement exposée aux
+> réclamations des ayants droit, et les conditions de Stripe interdisent la vente de produits
+> enfreignant la propriété intellectuelle (risque de suspension du compte et des paiements).
 
 ## Développement
 

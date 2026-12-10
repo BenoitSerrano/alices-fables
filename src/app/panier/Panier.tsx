@@ -107,6 +107,10 @@ function Panier() {
                     Frais de port calculés à l’étape suivante selon le pays de livraison (France et
                     Union européenne). TVA non applicable, art. 293 B du CGI.
                 </p>
+                <p className={styles.note}>
+                    Un lot à composer ? Vous indiquerez vos stickers dans le champ « Précisions » de
+                    la page de paiement.
+                </p>
                 <button type="button" className="bouton" onClick={payer} disabled={enCours}>
                     {enCours ? 'Un instant…' : 'Passer au paiement'}
                 </button>

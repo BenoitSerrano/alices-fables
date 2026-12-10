@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
         remotePatterns: [
             { protocol: 'https', hostname: 'files.stripe.com' },
             { protocol: 'https', hostname: '*.stripe.com' },
+            // Photos importées d'Etsy (provisoires, à remplacer par des photos hébergées par Stripe).
+            { protocol: 'https', hostname: 'i.etsystatic.com' },
         ],
     },
 };

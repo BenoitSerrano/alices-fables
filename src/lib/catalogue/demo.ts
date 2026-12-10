@@ -7,11 +7,13 @@ const STICKERS = '/maquette/stickers-automne.png';
 
 function demo(
     index: number,
-    produit: Omit<produitType, 'id' | 'creeLe' | 'variantes'> & {
+    produit: Omit<produitType, 'id' | 'creeLe' | 'variantes' | 'personnalisation'> & {
         variantes: Array<[string | null, number]>;
+        personnalisation?: string;
     },
 ): produitType {
     return {
+        personnalisation: null,
         ...produit,
         id: `prod_demo${index}`,
         creeLe: 1_760_000_000 - index * 86_400,
@@ -39,6 +41,7 @@ const CATALOGUE_DEMO: produitType[] = [
     }),
     demo(2, {
         slug: 'planche-cozy-automne',
+        personnalisation: 'Précisez quels stickers vous souhaitez au moment du paiement.',
         nom: 'Lot « Cozy automne »',
         description:
             'Citrouilles, chocolat chaud, pull douillet et petite sorcière : quinze stickers pour sentir la cannelle toute l’année.',
