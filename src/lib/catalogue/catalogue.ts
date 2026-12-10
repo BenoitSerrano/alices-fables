@@ -11,20 +11,46 @@ const CATALOGUE_TAG = 'catalogue';
 // Filet de sécurité si un webhook se perd : le catalogue se rafraîchit au plus tard toutes les heures.
 const REVALIDATE_SECONDES = 3600;
 
+type sourceType = 'stripe' | 'demo' | 'vide';
+
+// Le catalogue de démonstration n'est jamais servi par défaut : il faut le demander
+// (CATALOGUE_DEMO=1), pour qu'une clé Stripe oubliée en production ne publie pas de faux produits.
+function choisirSource(): sourceType {
+    if (process.env.STRIPE_SECRET_KEY) {
+        return 'stripe';
+    }
+    if (process.env.CATALOGUE_DEMO === '1') {
+        return 'demo';
+    }
+    if (process.env.NODE_ENV === 'production') {
+        throw new Error(
+            'STRIPE_SECRET_KEY manquante : renseignez-la, ou CATALOGUE_DEMO=1 pour afficher le catalogue de démonstration.',
+        );
+    }
+    // En développement, sans clé ni démo : boutique vide.
+    return 'vide';
+}
+
+const SOURCE = choisirSource();
+
 const chargerCatalogue = unstable_cache(
     async (): Promise<produitType[]> => {
-        const cle = process.env.STRIPE_SECRET_KEY;
-        if (!cle) {
+        if (SOURCE === 'demo') {
             return CATALOGUE_DEMO;
         }
-        const stripe = new Stripe(cle);
+        if (SOURCE === 'vide') {
+            return [];
+        }
+        const stripe = new Stripe(process.env.STRIPE_SECRET_KEY as string);
         const [products, prices] = await Promise.all([
             stripe.products.list({ active: true, limit: 100 }).autoPagingToArray({ limit: 1000 }),
             stripe.prices.list({ active: true, limit: 100 }).autoPagingToArray({ limit: 5000 }),
         ]);
         return mapperCatalogue(products, prices);
     },
-    ['catalogue'],
+    // La source fait partie de la clé : sinon un catalogue de démo resterait en cache (jusqu'à
+    // 1 h, et d'un build à l'autre) après l'ajout de la clé Stripe.
+    ['catalogue', SOURCE],
     { tags: [CATALOGUE_TAG], revalidate: REVALIDATE_SECONDES },
 );
 
@@ -47,15 +73,4 @@ async function listerProduitsLies(produit: produitType, nombre = 4) {
         .slice(0, nombre);
 }
 
-async function estCatalogueDemo() {
-    return !process.env.STRIPE_SECRET_KEY;
-}
-
-export {
-    CATALOGUE_TAG,
-    listerProduits,
-    listerNouveautes,
-    trouverProduit,
-    listerProduitsLies,
-    estCatalogueDemo,
-};
+export { CATALOGUE_TAG, listerProduits, listerNouveautes, trouverProduit, listerProduitsLies };

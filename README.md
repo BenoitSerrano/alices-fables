@@ -35,13 +35,19 @@ Les modifications apparaissent sur le site en quelques secondes (webhook), au pl
 
 ```bash
 npm install
-cp .env.example .env.local   # sans STRIPE_SECRET_KEY : catalogue de démonstration
+cp .env.example .env.local   # STRIPE_SECRET_KEY, ou CATALOGUE_DEMO=1 pour la maquette
 npm run dev
 npm test                     # Vitest : mapping catalogue, panier, webhook
 npm run typecheck
 ```
 
-Sans clé Stripe, le site affiche `src/lib/catalogue/demo.ts` (photos dans `public/maquette/`).
+Catalogue affiché selon la configuration :
+
+| `STRIPE_SECRET_KEY` | `CATALOGUE_DEMO` | Développement | Build / production |
+| --- | --- | --- | --- |
+| renseignée | — | produits Stripe | produits Stripe |
+| vide | `1` | démo (`src/lib/catalogue/demo.ts`) | démo |
+| vide | vide | boutique vide | **échec du build** |
 
 ## Mise en production (à faire)
 
