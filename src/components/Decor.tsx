@@ -3,11 +3,11 @@
 import { useId } from 'react';
 
 const COULEURS = {
-    citrouille: '#d9792b',
-    brique: '#a63f2e',
-    ocre: '#d6a84a',
-    sauge: '#8a9a6b',
-    lavande: '#8c7ba8',
+    terracotta: '#bc683f',
+    brique: '#9f4a37',
+    sable: '#d9a46c',
+    sauge: '#7d8a5c',
+    cacao: '#86482c',
 } as const;
 
 type couleurType = keyof typeof COULEURS;
@@ -62,7 +62,7 @@ function Feuille(props: {
     className?: string;
     rotation?: number;
 }) {
-    const couleur = COULEURS[props.couleur ?? 'citrouille'];
+    const couleur = COULEURS[props.couleur ?? 'terracotta'];
     return (
         <svg
             className={props.className}
@@ -75,14 +75,14 @@ function Feuille(props: {
                 d={FEUILLES[props.forme ?? 'simple']}
                 fill={couleur}
                 fillOpacity="0.75"
-                stroke="#4a3426"
+                stroke="#4a2a1c"
                 strokeOpacity="0.35"
                 strokeWidth="1.5"
                 strokeLinejoin="round"
             />
             <path
                 d="M50 92 L50 14"
-                stroke="#4a3426"
+                stroke="#4a2a1c"
                 strokeOpacity="0.35"
                 strokeWidth="1.5"
                 strokeLinecap="round"
@@ -97,14 +97,14 @@ function Lune(props: { className?: string }) {
         <svg className={props.className} viewBox="0 0 100 100" aria-hidden="true" focusable="false">
             <defs>
                 <radialGradient id="lune-halo" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stopColor="#f3dca0" stopOpacity="0.9" />
-                    <stop offset="80%" stopColor="#d6a84a" stopOpacity="0.35" />
-                    <stop offset="100%" stopColor="#d6a84a" stopOpacity="0" />
+                    <stop offset="0%" stopColor="#f3d6b4" stopOpacity="0.9" />
+                    <stop offset="80%" stopColor="#d9a46c" stopOpacity="0.35" />
+                    <stop offset="100%" stopColor="#d9a46c" stopOpacity="0" />
                 </radialGradient>
             </defs>
             <circle cx="50" cy="50" r="48" fill="url(#lune-halo)" />
-            <circle cx="40" cy="42" r="5" fill="#d6a84a" fillOpacity="0.25" />
-            <circle cx="60" cy="58" r="7" fill="#d6a84a" fillOpacity="0.2" />
+            <circle cx="40" cy="42" r="5" fill="#d9a46c" fillOpacity="0.25" />
+            <circle cx="60" cy="58" r="7" fill="#d9a46c" fillOpacity="0.2" />
         </svg>
     );
 }
@@ -122,7 +122,7 @@ function Vague(props: { className?: string; couleur?: couleurType }) {
             <path
                 d="M2 8 C 22 0, 38 16, 60 8 S 98 0, 120 8 S 158 16, 180 8 S 218 0, 238 8"
                 fill="none"
-                stroke={COULEURS[props.couleur ?? 'ocre']}
+                stroke={COULEURS[props.couleur ?? 'sable']}
                 strokeWidth="3"
                 strokeLinecap="round"
             />

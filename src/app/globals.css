@@ -1,28 +1,28 @@
 /* Design tokens Alice's Fables : papier aquarelle, encre sépia, automne et merveilleux. */
 :root {
-    --papier: #f6efe3;
-    --papier-clair: #fbf7ef;
-    --papier-fonce: #ece1cf;
-    --encre: #4a3426;
-    --encre-douce: #7a6352;
-    --citrouille: #d9792b;
-    --citrouille-fonce: #b85f1a;
-    --brique: #a63f2e;
-    --ocre: #d6a84a;
-    --sauge: #8a9a6b;
-    --lavande: #8c7ba8;
-    --lavande-pale: #e4dcef;
+    --papier: #f3e6d3;
+    --papier-clair: #faf3ea;
+    --papier-fonce: #e8d3b9;
+    --encre: #4a2a1c;
+    --encre-douce: #7a5040;
+    --terracotta: #bc683f;
+    --terracotta-fonce: #a0532f;
+    --brique: #9f4a37;
+    --sable: #d9a46c;
+    --sauge: #7d8a5c;
+    --cacao: #86482c;
+    --creme-rosee: #f0d9c4;
 
     --police-titre: var(--font-titre), 'Comic Sans MS', cursive;
     --police-texte: var(--font-fraunces), Georgia, serif;
 
     --rayon: 18px;
     --rayon-petit: 10px;
-    --ombre: 0 2px 0 rgba(74, 52, 38, 0.08), 0 10px 30px -12px rgba(74, 52, 38, 0.25);
+    --ombre: 0 2px 0 rgba(74, 42, 28, 0.08), 0 10px 30px -12px rgba(74, 42, 28, 0.25);
     --largeur: 1180px;
 
     /* Grain de papier (bruit fractal), en attendant un scan de papier aquarelle d'Alice. */
-    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.29 0 0 0 0 0.2 0 0 0 0 0.15 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.29 0 0 0 0 0.16 0 0 0 0 0.11 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 *,
@@ -90,7 +90,7 @@ a {
 }
 
 a:hover {
-    color: var(--citrouille-fonce);
+    color: var(--terracotta-fonce);
 }
 
 img {
@@ -100,13 +100,13 @@ img {
 }
 
 :focus-visible {
-    outline: 3px dashed var(--lavande);
+    outline: 3px dashed var(--cacao);
     outline-offset: 3px;
     border-radius: 4px;
 }
 
 ::selection {
-    background: var(--ocre);
+    background: var(--sable);
     color: var(--encre);
 }
 
@@ -114,7 +114,7 @@ img {
     width: 100%;
     max-width: var(--largeur);
     margin: 0 auto;
-    padding: 0 clamp(1rem, 4vw, 2rem);
+    padding-inline: clamp(1rem, 4vw, 2rem);
 }
 
 .visuellement-cache {
@@ -135,7 +135,7 @@ img {
     padding: 0.7em 1.5em;
     border: 2px solid var(--encre);
     border-radius: 255px 25px 225px 25px / 25px 225px 25px 255px;
-    background: var(--citrouille);
+    background: var(--brique);
     color: var(--papier-clair);
     font-family: var(--police-titre);
     font-size: 1.35rem;
@@ -152,7 +152,7 @@ img {
 
 .bouton:hover {
     color: var(--papier-clair);
-    background: var(--citrouille-fonce);
+    background: var(--cacao);
     transform: translate(-1px, -1px) rotate(-0.5deg);
     box-shadow: 4px 4px 0 var(--encre);
 }
@@ -174,16 +174,16 @@ img {
 }
 
 .bouton-secondaire:hover {
-    background: var(--lavande-pale);
+    background: var(--creme-rosee);
     color: var(--encre);
 }
 
-.bouton-lavande {
-    background: var(--lavande);
+.bouton-cacao {
+    background: var(--cacao);
 }
 
-.bouton-lavande:hover {
-    background: #75649a;
+.bouton-cacao:hover {
+    background: #6e3a24;
 }
 
 .champ {
@@ -197,7 +197,7 @@ img {
 }
 
 .champ:focus {
-    border-color: var(--lavande);
+    border-color: var(--cacao);
     outline: none;
 }
 
@@ -225,13 +225,13 @@ img {
 }
 
 .prose li::marker {
-    color: var(--citrouille);
+    color: var(--terracotta);
 }
 
 .prose blockquote {
     margin: 1.5em 0;
     padding: 0.8em 1.2em;
-    border-left: 4px solid var(--ocre);
+    border-left: 4px solid var(--sable);
     background: var(--papier-clair);
     border-radius: 0 var(--rayon-petit) var(--rayon-petit) 0;
 }
@@ -240,12 +240,12 @@ img {
     border: none;
     height: 14px;
     margin: 2em 0;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='14'%3E%3Cpath d='M2 7 Q 15 0 30 7 T 58 7' fill='none' stroke='%23d6a84a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='14'%3E%3Cpath d='M2 7 Q 15 0 30 7 T 58 7' fill='none' stroke='%23d9a46c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
         center / 60px 14px repeat-x;
 }
 
 .a-completer {
-    background: #f9e3b0;
+    background: #f6dcc0;
     padding: 0 0.3em;
     border-radius: 4px;
 }
@@ -269,7 +269,7 @@ img {
 .prose th,
 .prose td {
     padding: 0.6em 0.8em;
-    border: 1px solid rgba(74, 52, 38, 0.2);
+    border: 1px solid rgba(74, 42, 28, 0.2);
     text-align: left;
     vertical-align: top;
 }

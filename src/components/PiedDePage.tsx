@@ -6,7 +6,7 @@ import styles from './PiedDePage.module.css';
 function PiedDePage() {
     return (
         <footer className={styles.pied}>
-            <Vague className={styles.vague} couleur="ocre" />
+            <Vague className={styles.vague} couleur="sable" />
             <div className={`conteneur ${styles.grille}`}>
                 <div>
                     <p className={styles.nom}>

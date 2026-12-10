@@ -13,7 +13,7 @@ function EnTete() {
                 <Link href="/" className={styles.logo} aria-label={`${SITE.nom}, accueil`}>
                     <Feuille
                         forme="erable"
-                        couleur="citrouille"
+                        couleur="terracotta"
                         className={styles.logoFeuille}
                         rotation={-18}
                     />

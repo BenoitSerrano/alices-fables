@@ -15,7 +15,7 @@ function LienPanier() {
             <svg viewBox="0 0 32 32" aria-hidden="true" className={styles.icone}>
                 <path
                     d="M6 12 h20 l-2.5 14 a2 2 0 0 1 -2 1.7 h-11 a2 2 0 0 1 -2 -1.7 Z"
-                    fill="#d6a84a"
+                    fill="#d9a46c"
                     fillOpacity="0.5"
                     stroke="currentColor"
                     strokeWidth="2"

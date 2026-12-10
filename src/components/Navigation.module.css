@@ -23,11 +23,11 @@
 
 .lien:hover {
     color: var(--brique);
-    background: rgba(214, 168, 74, 0.18);
+    background: rgba(217, 164, 108, 0.18);
 }
 
 .actif {
-    background: rgba(214, 168, 74, 0.28);
+    background: rgba(217, 164, 108, 0.28);
 }
 
 .burger {

@@ -52,7 +52,7 @@ function Merci() {
     return (
         <>
             <div style={{ width: '5rem', margin: '0 auto 1rem' }}>
-                <Feuille forme="erable" couleur="citrouille" rotation={-15} />
+                <Feuille forme="erable" couleur="terracotta" rotation={-15} />
             </div>
             <h1>Merci infiniment ! 🍂</h1>
             <p>

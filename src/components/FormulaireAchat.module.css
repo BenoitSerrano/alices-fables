@@ -33,13 +33,13 @@
 }
 
 .variante:has(:focus-visible) {
-    outline: 3px dashed var(--lavande);
+    outline: 3px dashed var(--cacao);
     outline-offset: 3px;
 }
 
 .choisie {
     border-color: var(--encre);
-    background: var(--ocre);
+    background: var(--sable);
     font-weight: 600;
 }
 
@@ -70,7 +70,7 @@
 .personnalisation {
     margin: 0 0 1.2rem;
     padding: 0.7rem 1rem;
-    background: var(--lavande-pale);
+    background: var(--creme-rosee);
     border-radius: var(--rayon-petit);
     font-size: 0.95rem;
 }

@@ -41,15 +41,15 @@
 
 .filtre:hover {
     color: var(--encre);
-    background: var(--lavande-pale);
+    background: var(--creme-rosee);
 }
 
 .actif {
-    background: var(--ocre);
+    background: var(--sable);
 }
 
 .actif:hover {
-    background: var(--ocre);
+    background: var(--sable);
 }
 
 .vide {

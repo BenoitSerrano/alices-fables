@@ -22,7 +22,7 @@ async function Boutique(props: { categorie?: categorieType }) {
     return (
         <div className={`conteneur ${styles.boutique}`}>
             <header className={styles.entete}>
-                <Lavis couleur="citrouille" className={styles.lavis} graine={5} />
+                <Lavis couleur="terracotta" className={styles.lavis} graine={5} />
                 <h1>{props.categorie ? CATEGORIE_LABELS[props.categorie] : 'La boutique'}</h1>
                 <p>Chaque création est imprimée, découpée et emballée à la main par Alice.</p>
             </header>

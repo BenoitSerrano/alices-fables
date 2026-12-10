@@ -42,7 +42,7 @@
     padding: 1rem 1.2rem;
     list-style: none;
     background: var(--papier-clair);
-    border: 2px dashed rgba(74, 52, 38, 0.25);
+    border: 2px dashed rgba(74, 42, 28, 0.25);
     border-radius: var(--rayon);
     font-size: 0.95rem;
 }

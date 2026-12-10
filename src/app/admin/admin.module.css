@@ -79,7 +79,7 @@
 }
 
 .onglets button[aria-pressed='true'] {
-    background: var(--ocre);
+    background: var(--sable);
 }
 
 .commandes {
@@ -93,7 +93,7 @@
 .commande {
     padding: 1.2rem 1.4rem;
     background: var(--papier-clair);
-    border-left: 6px solid var(--citrouille);
+    border-left: 6px solid var(--terracotta);
     border-radius: var(--rayon-petit);
     box-shadow: var(--ombre);
 }
@@ -135,7 +135,7 @@
     display: flex;
     gap: 0.4rem;
     padding: 0.2rem 0;
-    border-bottom: 1px dashed rgba(74, 52, 38, 0.15);
+    border-bottom: 1px dashed rgba(74, 42, 28, 0.15);
 }
 
 .articles li span {
@@ -178,6 +178,6 @@
     grid-column: 1 / -1;
     margin: 0;
     padding: 0.6rem 0.9rem;
-    background: #f9e3b0;
+    background: #f6dcc0;
     border-radius: var(--rayon-petit);
 }

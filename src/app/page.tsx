@@ -13,7 +13,7 @@ export default async function Accueil() {
         <>
             <section className={`conteneur ${styles.hero}`}>
                 <div className={styles.heroTexte}>
-                    <Lavis couleur="lavande" className={styles.heroLavis} graine={7} />
+                    <Lavis couleur="cacao" className={styles.heroLavis} graine={7} />
                     <p className={styles.surtitre}>Il était une fois…</p>
                     <h1>
                         des petites choses
@@ -38,7 +38,7 @@ export default async function Accueil() {
                     <Lune className={styles.lune} />
                     <Feuille
                         forme="erable"
-                        couleur="citrouille"
+                        couleur="terracotta"
                         className={styles.feuille1}
                         rotation={-25}
                     />
@@ -50,7 +50,7 @@ export default async function Accueil() {
                     />
                     <Feuille
                         forme="simple"
-                        couleur="ocre"
+                        couleur="sable"
                         className={styles.feuille3}
                         rotation={70}
                     />
@@ -77,7 +77,7 @@ export default async function Accueil() {
 
             <section className={`conteneur ${styles.section}`} aria-labelledby="titre-club">
                 <div className={styles.club}>
-                    <Lavis couleur="ocre" className={styles.clubLavis} graine={11} />
+                    <Lavis couleur="sable" className={styles.clubLavis} graine={11} />
                     <div className={styles.clubTexte}>
                         <p className={styles.surtitre}>Chaque mois dans votre boîte aux lettres</p>
                         <h2 id="titre-club">Le Mail Club ✉️</h2>
@@ -89,7 +89,7 @@ export default async function Accueil() {
                         </p>
                         <a
                             href={SITE.liens.mailClub}
-                            className="bouton bouton-lavande"
+                            className="bouton bouton-cacao"
                             target="_blank"
                             rel="noopener"
                         >
