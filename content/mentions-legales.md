@@ -6,7 +6,7 @@ titre: Mentions légales
 
 ## Éditrice du site
 
-Le site est édité par <span class="a-completer">Prénom Nom</span>, entrepreneuse individuelle
+Le site est édité par Alice Serrano, entrepreneuse individuelle
 (micro-entreprise), exerçant sous le nom commercial **Alice’s Fables**.
 
 - Adresse : <span class="a-completer">adresse postale (ou adresse de domiciliation)</span>

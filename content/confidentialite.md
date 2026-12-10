@@ -7,8 +7,8 @@ description: Comment Alice’s Fables collecte et protège vos données.
 
 ## Responsable du traitement
 
-<span class="a-completer">Prénom Nom</span>, entrepreneuse individuelle exerçant sous le nom
-Alice’s Fables — <span class="a-completer">alicesfables@gmail.com</span>.
+Alice Serrano, entrepreneuse individuelle exerçant sous le nom
+Alice’s Fables — alicesfables@gmail.com.
 
 ## Données collectées et finalités
 
@@ -47,7 +47,7 @@ lutte contre la fraude.
 
 Conformément au RGPD et à la loi « Informatique et Libertés », vous disposez d’un droit d’accès,
 de rectification, d’effacement, de limitation, d’opposition et de portabilité de vos données.
-Pour les exercer, écrivez à <span class="a-completer">alicesfables@gmail.com</span>.
+Pour les exercer, écrivez à alicesfables@gmail.com.
 
 Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez
 adresser une réclamation à la [CNIL](https://www.cnil.fr).

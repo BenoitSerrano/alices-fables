@@ -3,18 +3,16 @@ titre: Conditions générales de vente
 description: Conditions de vente de la boutique en ligne Alice’s Fables.
 ---
 
-<!-- Modèle à faire relire avant la mise en production. Passages surlignés : à compléter. -->
-
-_Dernière mise à jour : <span class="a-completer">date</span>_
+_Dernière mise à jour : 10 décembre 2026_
 
 ## 1. Objet et vendeuse
 
 Les présentes conditions générales de vente (CGV) s’appliquent à toute commande passée sur le
 site **Alice’s Fables** par un consommateur (ci-après « le Client ») auprès de
-<span class="a-completer">Prénom Nom</span>, entrepreneuse individuelle, SIRET
+Alice Serrano, entrepreneuse individuelle, SIRET
 <span class="a-completer">000 000 000 00000</span>, domiciliée
 <span class="a-completer">adresse</span>, joignable à l’adresse
-<span class="a-completer">alicesfables@gmail.com</span> (ci-après « la Vendeuse »).
+alicesfables@gmail.com (ci-après « la Vendeuse »).
 
 Toute commande implique l’acceptation sans réserve des présentes CGV, accessibles à tout moment
 sur le site.
@@ -73,7 +71,7 @@ d’un délai de **14 jours** à compter de la réception des produits pour exer
 rétractation, sans avoir à motiver sa décision.
 
 Pour l’exercer, le Client informe la Vendeuse de sa décision par une déclaration dénuée
-d’ambiguïté (par exemple par e-mail à <span class="a-completer">alicesfables@gmail.com</span>),
+d’ambiguïté (par exemple par e-mail à alicesfables@gmail.com),
 ou au moyen du formulaire ci-dessous. Il renvoie ensuite les produits, neufs et dans leur état
 d’origine, au plus tard 14 jours après avoir communiqué sa décision, à l’adresse
 <span class="a-completer">adresse de retour</span>. **Les frais de retour sont à la charge du
@@ -90,7 +88,7 @@ du Client ou nettement personnalisés (article L. 221-28 du Code de la consommat
 
 ### Formulaire de rétractation
 
-> À l’attention de <span class="a-completer">Prénom Nom</span>, Alice’s Fables,
+> À l’attention de Alice Serrano, Alice’s Fables,
 > <span class="a-completer">adresse</span>, <span class="a-completer">e-mail</span> :
 >
 > Je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien
@@ -133,7 +131,7 @@ suivants du Code civil).
 > bien est conservé ou à un remboursement intégral contre restitution du bien.
 
 Pour toute réclamation, le Client contacte la Vendeuse à l’adresse
-<span class="a-completer">alicesfables@gmail.com</span>.
+alicesfables@gmail.com.
 
 ## 9. Propriété intellectuelle
 
@@ -150,8 +148,7 @@ Les données collectées lors de la commande sont traitées conformément à la 
 
 En cas de litige, le Client s’adresse en priorité à la Vendeuse pour trouver une solution
 amiable. À défaut, il peut recourir gratuitement au médiateur de la consommation dont relève la
-Vendeuse : <span class="a-completer">nom, adresse et site du médiateur</span> (articles L. 612-1
-et suivants du Code de la consommation).
+Vendeuse (articles L. 612-1 et suivants du Code de la consommation).
 
 Les présentes CGV sont soumises au droit français. À défaut d’accord amiable, le litige sera porté
 devant la juridiction compétente selon les règles de droit commun.

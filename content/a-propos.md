@@ -5,8 +5,6 @@ description: L’histoire d’Alice’s Fables, petite boutique d’illustration
 
 <!-- TODO(Alice) : texte définitif et photo de l’atelier. Le texte ci-dessous est un exemple. -->
 
-> <span class="a-completer">Texte provisoire, à remplacer par celui d’Alice.</span>
-
 Depuis toute petite, je remplis mes carnets de châteaux perdus dans la brume, de dragons qui
 traversent la lune et de petites sorcières un peu distraites. **Alice’s Fables**, c’est l’endroit
 où ces histoires prennent la forme de stickers, de marque-pages et de prints que vous pouvez

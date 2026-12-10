@@ -7,7 +7,6 @@ Une question sur une commande, une envie de collaboration ou simplement un petit
 tous les messages et réponds généralement sous 48 heures (hors week-end). ☕
 
 **Par e-mail :** [alicesfables@gmail.com](mailto:alicesfables@gmail.com)
-<span class="a-completer">(adresse à confirmer)</span>
 
 **Sur les réseaux :**
 
