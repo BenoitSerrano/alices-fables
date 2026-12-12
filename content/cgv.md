@@ -133,18 +133,51 @@ suivants du Code civil).
 Pour toute réclamation, le Client contacte la Vendeuse à l’adresse
 alicesfables@gmail.com.
 
-## 9. Propriété intellectuelle
+<h2 id="abonnement-mail-club">9. Abonnement « Elysian Mail Club »</h2>
+
+**Objet.** L’abonnement donne droit, chaque mois, à l’envoi d’une enveloppe contenant des
+créations exclusives (à titre indicatif : un print, trois stickers et un marque-page). Le contenu
+change chaque mois ; les photographies de présentation ne sont pas contractuelles.
+
+**Prix et paiement.** Le prix mensuel, livraison comprise, est indiqué sur la page Mail Club selon
+la zone de livraison (France ou Union européenne). TVA non applicable, art. 293 B du CGI. Le
+premier mois est payé à l’inscription ; l’abonnement est ensuite reconduit chaque mois, sans
+engagement de durée, et payé automatiquement à la date anniversaire de l’inscription, par le
+moyen de paiement enregistré auprès de Stripe. Toute modification de prix est notifiée par e-mail
+au moins 30 jours avant de s’appliquer ; l’abonné peut résilier avant son entrée en vigueur.
+
+**Envois.** Les enveloppes sont expédiées une fois par mois, aux alentours du 15, par lettre
+simple non suivie, à l’adresse enregistrée dans l’espace d’abonnement. Chaque mois payé donne
+droit à une enveloppe ; la première part lors de l’envoi qui suit l’inscription. Conformément à
+l’article L. 216-5 du Code de la consommation, la Vendeuse supporte le risque de perte jusqu’à la
+réception : une enveloppe non reçue est renvoyée ou le mois remboursé, sur simple signalement.
+
+**Résiliation.** L’abonné peut résilier à tout moment, en ligne, depuis son espace d’abonnement
+(article L. 215-1-1 du Code de la consommation). La résiliation prend effet à la fin de la
+période mensuelle en cours, qui reste due et donne droit à son enveloppe ; aucun prélèvement
+n’intervient ensuite.
+
+**Défaut de paiement.** En cas d’échec d’un prélèvement, Stripe informe l’abonné et procède à de
+nouvelles tentatives. Aucune enveloppe n’est envoyée pour un mois impayé ; l’abonnement est
+résilié automatiquement si les tentatives échouent.
+
+**Droit de rétractation.** L’abonné dispose d’un délai de **14 jours** à compter de la réception
+de la première enveloppe pour se rétracter, dans les conditions de la section 7 (article L. 221-18
+du Code de la consommation). Le premier mois est alors remboursé, déduction faite des frais de
+retour de l’enveloppe, à la charge de l’abonné.
+
+## 10. Propriété intellectuelle
 
 Les illustrations reproduites sur les produits et sur le site restent la propriété exclusive de
 la Vendeuse. L’achat d’un produit ne confère aucun droit de reproduction : les produits sont
 destinés à un usage strictement personnel.
 
-## 10. Données personnelles
+## 11. Données personnelles
 
 Les données collectées lors de la commande sont traitées conformément à la page
 [Données personnelles](/confidentialite).
 
-## 11. Médiation et litiges
+## 12. Médiation et litiges
 
 En cas de litige, le Client s’adresse en priorité à la Vendeuse pour trouver une solution
 amiable. À défaut, il peut recourir gratuitement au médiateur de la consommation dont relève la

@@ -1,14 +1,13 @@
 import type { Metadata } from 'next';
-import { Fraunces, Patrick_Hand } from 'next/font/google';
+import { Caveat, Fraunces } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import { EnTete } from '@/components/EnTete';
 import { PiedDePage } from '@/components/PiedDePage';
 import { SITE } from '@/lib/site';
 import './globals.css';
 
-// Patrick Hand plutôt que Gaegu : Gaegu n'a pas les lettres accentuées du français.
-const patrickHand = Patrick_Hand({
-    weight: '400',
+// Caveat : police manuscrite des titres, boutons et navigation (police variable 400 à 700).
+const caveat = Caveat({
     subsets: ['latin', 'latin-ext'],
     variable: '--font-titre',
     display: 'swap',
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
     return (
-        <html lang="fr" className={`${patrickHand.variable} ${fraunces.variable}`}>
+        <html lang="fr" className={`${caveat.variable} ${fraunces.variable}`}>
             <body>
                 <a href="#contenu" className="visuellement-cache">
                     Aller au contenu

@@ -3,12 +3,11 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import { SITE } from '@/lib/site';
 import styles from './Navigation.module.css';
 
 const LIENS = [
     { href: '/boutique', label: 'Boutique' },
-    { href: SITE.liens.mailClub, label: 'Mail Club', externe: true },
+    { href: '/mail-club', label: 'Mail Club' },
     { href: '/a-propos', label: 'À propos' },
     { href: '/faq', label: 'FAQ & livraison' },
     { href: '/contact', label: 'Contact' },
@@ -35,17 +34,15 @@ function Navigation() {
             </button>
             <ul id="menu-principal" className={`${styles.liste} ${ouvert ? styles.ouvert : ''}`}>
                 {LIENS.map((lien) => {
-                    const actif = !lien.externe && chemin.startsWith(lien.href);
+                    const actif = chemin.startsWith(lien.href);
                     return (
                         <li key={lien.href}>
                             <Link
                                 href={lien.href}
                                 className={`${styles.lien} ${actif ? styles.actif : ''}`}
                                 aria-current={actif ? 'page' : undefined}
-                                {...(lien.externe ? { target: '_blank', rel: 'noopener' } : {})}
                             >
                                 {lien.label}
-                                {lien.externe && <span aria-hidden="true"> ↗</span>}
                             </Link>
                         </li>
                     );

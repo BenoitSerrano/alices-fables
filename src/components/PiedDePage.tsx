@@ -43,9 +43,7 @@ function PiedDePage() {
                             </a>
                         </li>
                         <li>
-                            <a href={SITE.liens.mailClub} target="_blank" rel="noopener">
-                                Mail Club (Patreon)
-                            </a>
+                            <Link href="/mail-club">{SITE.mailClub.nom}</Link>
                         </li>
                     </ul>
                 </div>

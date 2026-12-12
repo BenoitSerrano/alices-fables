@@ -35,6 +35,23 @@ encaisser (choix assumé, module isolé et extractible).
 
 Les modifications apparaissent sur le site en quelques secondes (webhook), au plus tard en 1 h.
 
+## Elysian Mail Club (abonnement)
+
+Abonnement mensuel (1 print, 3 stickers, 1 marque-page exclusifs), remplaçant Patreon.
+
+- **Prix** : deux prix récurrents mensuels dans Stripe sur un produit « Mail Club », avec les
+  *lookup keys* `mail-club-fr` (France) et `mail-club-ue` (UE). Le site les lit au build
+  (`src/lib/mailClub/tarifs.ts`) ; tant qu'ils n'existent pas, `/mail-club` affiche « inscriptions
+  bientôt ouvertes ». Prix récurrent : ce produit n'apparaît pas dans la boutique.
+- **Pages** : `/mail-club` (présentation, abonnement France / UE), `/mail-club/bienvenue`,
+  `/admin/mail-club` (membres à servir, export CSV des adresses, « Envoi du mois fait »).
+- **Règle d'envoi** : une enveloppe par mois payé ; jour d'envoi indicatif dans `SITE.mailClub`.
+- **Portail client Stripe** (résiliation, carte, adresse) : configuré par
+  `STRIPE_CONFIG_KEY=sk_test_... node scripts/configurer-portail-stripe.ts` (rejouable,
+  `--production` pour une clé live), qui affiche le lien de connexion à copier dans
+  `NEXT_PUBLIC_MAIL_CLUB_PORTAIL_URL`.
+- Côté API et réglages Stripe : section alices-fables du README de multi-usage-api.
+
 ## Import depuis Etsy
 
 Voir [scripts/import-etsy/README.md](scripts/import-etsy/README.md) : 15 annonces prêtes.

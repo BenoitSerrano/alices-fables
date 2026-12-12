@@ -24,8 +24,8 @@ en France. Je suis artisane à plein temps : chaque commande soutient directemen
 
 ## Le Mail Club
 
-Chaque mois, les membres du **Mail Club** reçoivent des créations exclusives. Tout se passe sur
-[Patreon](https://www.patreon.com/cw/AliceElysianArt).
+Chaque mois, les membres de l’**Elysian Mail Club** reçoivent une enveloppe avec un print, trois
+stickers et un marque-page exclusifs, introuvables ailleurs. [Découvrir le Mail Club](/mail-club)
 
 ## On reste en contact ?
 

@@ -12,11 +12,12 @@ Alice’s Fables — alicesfables@gmail.com.
 
 ## Données collectées et finalités
 
-| Données                                                  | Finalité                                                                                  | Base légale          | Durée de conservation                                                                                                   |
-| -------------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Nom, e-mail, adresse de livraison, détail de la commande | Traiter et expédier la commande, vous informer de son envoi, gérer le service après-vente | Exécution du contrat | Durée de la relation commerciale, puis archivage 10 ans pour les pièces comptables (art. L. 123-22 du Code de commerce) |
-| Données de paiement                                      | Paiement sécurisé                                                                         | Exécution du contrat | Traitées uniquement par Stripe, jamais par Alice’s Fables                                                               |
-| Statistiques de visite anonymes                          | Mesurer l’audience du site                                                                | Intérêt légitime     | Données agrégées, sans cookie ni identifiant personnel                                                                  |
+| Données                                                            | Finalité                                                                                  | Base légale          | Durée de conservation                                                                                                   |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Nom, e-mail, adresse de livraison, détail de la commande           | Traiter et expédier la commande, vous informer de son envoi, gérer le service après-vente | Exécution du contrat | Durée de la relation commerciale, puis archivage 10 ans pour les pièces comptables (art. L. 123-22 du Code de commerce) |
+| Abonnés au Mail Club : nom, e-mail, adresse, historique des envois | Gérer l’abonnement, envoyer les enveloppes, vous prévenir de leur départ                  | Exécution du contrat | Durée de l’abonnement, puis archivage 10 ans pour les pièces comptables                                                 |
+| Données de paiement                                                | Paiement sécurisé                                                                         | Exécution du contrat | Traitées uniquement par Stripe, jamais par Alice’s Fables                                                               |
+| Statistiques de visite anonymes                                    | Mesurer l’audience du site                                                                | Intérêt légitime     | Données agrégées, sans cookie ni identifiant personnel                                                                  |
 
 Aucune donnée n’est vendue ni utilisée à des fins publicitaires. Aucune newsletter n’est envoyée
 sans votre accord.

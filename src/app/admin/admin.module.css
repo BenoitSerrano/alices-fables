@@ -74,7 +74,7 @@
     color: var(--encre);
     font-family: var(--police-titre);
     font-size: 1.2rem;
-    font-weight: 400;
+    font-weight: 700;
     cursor: pointer;
 }
 
@@ -143,7 +143,7 @@
 }
 
 .totalCommande {
-    font-weight: 400;
+    font-weight: 700;
 }
 
 .adresse {
@@ -180,4 +180,91 @@
     padding: 0.6rem 0.9rem;
     background: #f6dcc0;
     border-radius: var(--rayon-petit);
+}
+
+.navAdmin {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px dashed rgba(74, 42, 28, 0.2);
+}
+
+.navAdmin a {
+    padding: 0.3rem 1rem 0.5rem;
+    font-family: var(--police-titre);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--encre-douce);
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+}
+
+.navAdmin a[aria-current='page'] {
+    color: var(--encre);
+    border-bottom-color: var(--brique);
+}
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+    background: var(--papier-clair);
+    border-radius: var(--rayon-petit);
+    overflow: hidden;
+    box-shadow: var(--ombre);
+    font-size: 0.95rem;
+}
+
+.tableau th,
+.tableau td {
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px dashed rgba(74, 42, 28, 0.15);
+}
+
+.tableau th {
+    background: var(--papier-fonce);
+    font-weight: 600;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.05rem 0.6rem;
+    border-radius: 999px;
+    background: var(--papier-fonce);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.badgeServir {
+    background: var(--sable);
+    font-weight: 600;
+}
+
+.badgeAlerte {
+    background: #f2c4b5;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.succes {
+    margin: 0 0 1rem;
+    padding: 0.7rem 1rem;
+    background: #dfe6cf;
+    border-radius: var(--rayon-petit);
+}
+
+@media (max-width: 760px) {
+    .tableau {
+        display: block;
+        overflow-x: auto;
+    }
 }

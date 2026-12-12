@@ -73,4 +73,11 @@ async function listerProduitsLies(produit: produitType, nombre = 4) {
         .slice(0, nombre);
 }
 
-export { CATALOGUE_TAG, listerProduits, listerNouveautes, trouverProduit, listerProduitsLies };
+export {
+    CATALOGUE_TAG,
+    SOURCE,
+    listerProduits,
+    listerNouveautes,
+    trouverProduit,
+    listerProduitsLies,
+};

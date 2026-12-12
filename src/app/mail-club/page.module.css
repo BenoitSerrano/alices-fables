@@ -1,0 +1,157 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+    padding-top: clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.heroTexte {
+    position: relative;
+}
+
+.lavis {
+    position: absolute;
+    z-index: -1;
+    width: 120%;
+    top: -20%;
+    left: -15%;
+    opacity: 0.6;
+}
+
+.surtitre {
+    margin-bottom: 0.3rem;
+    font-family: var(--police-titre);
+    font-size: 1.6rem;
+    color: var(--brique);
+}
+
+.intro {
+    max-width: 36rem;
+    font-size: 1.15rem;
+}
+
+.prixAccroche {
+    font-family: var(--police-titre);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--brique);
+}
+
+.heroImage {
+    justify-self: center;
+    width: min(100%, 300px);
+    padding: 0.7rem;
+    background: var(--papier-clair);
+    box-shadow: var(--ombre);
+    transform: rotate(-3deg);
+}
+
+.section {
+    position: relative;
+    padding-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.contenu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1.2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contenu li {
+    display: grid;
+    justify-items: center;
+    gap: 0.2rem;
+    padding: 1.5rem 1rem;
+    background: var(--papier-clair);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    text-align: center;
+}
+
+.contenu strong {
+    font-family: var(--police-titre);
+    font-size: 1.8rem;
+}
+
+.icone {
+    font-size: 2.4rem;
+}
+
+.note {
+    margin-top: 1.2rem;
+    font-size: 0.92rem;
+    color: var(--encre-douce);
+}
+
+.etapes {
+    display: grid;
+    gap: 0.8rem;
+    max-width: 46rem;
+    padding-left: 1.4rem;
+}
+
+.etapes li::marker {
+    font-family: var(--police-titre);
+    font-weight: 700;
+    color: var(--brique);
+}
+
+.formules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+    max-width: 46rem;
+}
+
+.formule {
+    display: grid;
+    gap: 0.5rem;
+    justify-items: start;
+    padding: 1.6rem;
+    background: var(--papier-clair);
+    border: 2px solid var(--encre);
+    border-radius: 30px 10px 36px 12px;
+    box-shadow: 4px 4px 0 var(--encre);
+}
+
+.formule h3 {
+    margin: 0;
+}
+
+.detail {
+    margin: 0;
+    color: var(--encre-douce);
+    font-size: 0.95rem;
+}
+
+.prix {
+    margin: 0.4rem 0 0;
+    font-family: var(--police-titre);
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--brique);
+}
+
+.prix span {
+    font-size: 1.4rem;
+    color: var(--encre-douce);
+}
+
+.ferme {
+    font-size: 1.15rem;
+}
+
+.feuille {
+    width: 2.6rem;
+}
+
+@media (max-width: 860px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+}

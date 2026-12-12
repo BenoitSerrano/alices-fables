@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { GrilleProduits } from '@/components/CarteProduit';
 import { Feuille, Lavis, Lune } from '@/components/Decor';
 import { listerNouveautes } from '@/lib/catalogue/catalogue';
-import { SITE } from '@/lib/site';
+import { decrireContenuMailClub, SITE } from '@/lib/site';
 import styles from './page.module.css';
 
 export default async function Accueil() {
@@ -79,21 +79,15 @@ export default async function Accueil() {
                     <Lavis couleur="sable" className={styles.clubLavis} graine={11} />
                     <div className={styles.clubTexte}>
                         <p className={styles.surtitre}>Chaque mois dans votre boîte aux lettres</p>
-                        <h2 id="titre-club">Le Mail Club ✉️</h2>
-                        {/* TODO(Alice) : décrire précisément le contenu du Mail Club. */}
+                        <h2 id="titre-club">L’{SITE.mailClub.nom} ✉️</h2>
                         <p>
                             Rejoignez le cercle des lectrices et lecteurs de fables : chaque mois,
-                            une enveloppe garnie d’illustrations exclusives, de stickers et de
-                            petites surprises, réservée aux membres.
+                            une enveloppe avec {decrireContenuMailClub()} exclusifs, réservés aux
+                            membres.
                         </p>
-                        <a
-                            href={SITE.liens.mailClub}
-                            className="bouton bouton-cacao"
-                            target="_blank"
-                            rel="noopener"
-                        >
-                            Rejoindre sur Patreon
-                        </a>
+                        <Link href="/mail-club" className="bouton bouton-cacao">
+                            Découvrir le Mail Club
+                        </Link>
                     </div>
                     <div className={styles.clubImage}>
                         <Image

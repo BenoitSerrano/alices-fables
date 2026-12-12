@@ -55,9 +55,32 @@ selon les écrans et les tirages : chaque pièce est imprimée et découpée à 
 Les illustrations sont réservées à un **usage personnel**. Toute reproduction, revente ou
 utilisation commerciale est interdite sans mon accord écrit.
 
-## Mail Club & Etsy
+## Le Mail Club
 
-Le **Mail Club** est un abonnement mensuel géré sur
-[Patreon](https://www.patreon.com/cw/AliceElysianArt), indépendant de cette boutique. Certaines
-créations sont aussi disponibles sur [Etsy](https://www.etsy.com/fr/shop/AlicesFables) : les
-commandes passées sur Etsy suivent les conditions d’Etsy.
+### Comment fonctionne l’abonnement ?
+
+Chaque mois, les membres de l’[Elysian Mail Club](/mail-club) reçoivent une enveloppe avec un
+print, trois stickers et un marque-page exclusifs. L’abonnement se renouvelle chaque mois à la
+date de votre inscription, livraison comprise, sans engagement.
+
+### Quand vais-je recevoir ma première enveloppe ?
+
+Les enveloppes partent une fois par mois, vers le 15. La vôtre part au premier envoi qui suit
+votre inscription, et un e-mail vous prévient de son départ. Les enveloppes voyagent en lettre
+simple (sans numéro de suivi) : comptez 2 à 5 jours en France, un peu plus dans le reste de
+l’Union européenne.
+
+### Comment résilier ou changer d’adresse ?
+
+Depuis votre espace d’abonnement, accessible depuis la page [Mail Club](/mail-club) : vous y
+indiquez l’e-mail utilisé lors de l’inscription et recevez un lien de connexion. La résiliation
+prend effet à la fin du mois déjà payé, dont vous recevez l’enveloppe.
+
+### Mon enveloppe n’est pas arrivée
+
+Écrivez-moi via la page [Contact](/contact) : je vous en renvoie une ou je vous rembourse le mois.
+
+## Etsy
+
+Certaines créations sont aussi disponibles sur [Etsy](https://www.etsy.com/fr/shop/AlicesFables) :
+les commandes passées sur Etsy suivent les conditions d’Etsy.

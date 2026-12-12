@@ -92,6 +92,23 @@ type commandeType = {
     } | null;
 };
 
+type adresseType = NonNullable<commandeType['adresse']>;
+
+type membreType = {
+    subscriptionId: string;
+    nom: string | null;
+    email: string | null;
+    zone: 'fr' | 'ue' | null;
+    // Statut Stripe de l'abonnement (active, past_due…).
+    statut: string;
+    adresse: adresseType | null;
+    membreDepuis: string;
+    periodeEnCours: { debut: string; fin: string };
+    dernierEnvoi: string | null;
+    aServir: boolean;
+    resiliationPrevue: boolean;
+};
+
 const api = {
     creerPaiement: (items: Array<{ priceId: string; quantity: number }>) =>
         appeler<{ url: string }>('/checkout', { method: 'POST', body: { items } }),
@@ -108,6 +125,14 @@ const api = {
         appeler<{ commandes: commandeType[]; nextCursor: string | null }>('/admin/commandes', {
             query: cursor ? { cursor } : {},
         }),
+    sAbonner: (zone: 'fr' | 'ue') =>
+        appeler<{ url: string }>('/mail-club/abonnement', { method: 'POST', body: { zone } }),
+    listerMembres: () => appeler<{ membres: membreType[] }>('/admin/mail-club'),
+    enregistrerEnvoi: (subscriptionIds: string[]) =>
+        appeler<{ servis: number; ignores: Array<{ subscriptionId: string; raison: string }> }>(
+            '/admin/mail-club/envoi',
+            { method: 'POST', body: { subscriptionIds } },
+        ),
     marquerExpediee: (sessionId: string, params: { numeroSuivi?: string; transporteur?: string }) =>
         appeler<commandeType>(`/admin/commandes/${encodeURIComponent(sessionId)}/expedition`, {
             method: 'POST',
@@ -116,4 +141,4 @@ const api = {
 };
 
 export { api, jeton, ApiError, CHEMIN_CONNEXION };
-export type { commandeType };
+export type { commandeType, membreType };

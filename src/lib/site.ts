@@ -13,8 +13,26 @@ const SITE = {
         instagram: 'https://www.instagram.com/alices_fables/',
         tiktok: 'https://www.tiktok.com/@alice_elysian',
         etsy: 'https://www.etsy.com/fr/shop/AlicesFables',
-        mailClub: 'https://www.patreon.com/cw/AliceElysianArt',
+    },
+    // Elysian Mail Club : abonnement mensuel géré dans Stripe (prix récurrents `mail-club-fr`
+    // et `mail-club-ue`, lus au build : voir src/lib/mailClub/tarifs.ts).
+    mailClub: {
+        nom: 'Elysian Mail Club',
+        // Jour approximatif du départ des enveloppes, chaque mois. TODO(Alice) : à confirmer.
+        jourEnvoi: 15,
+        contenu: ['1 print', '3 stickers', '1 marque-page'],
+        // Lien de connexion au portail client Stripe (Paramètres > Portail client > Lien de
+        // connexion), où les membres résilient et mettent à jour carte et adresse.
+        portail: process.env.NEXT_PUBLIC_MAIL_CLUB_PORTAIL_URL || null,
     },
 };
 
-export { SITE };
+// « 1 print, 3 stickers et 1 marque-page »
+function decrireContenuMailClub() {
+    const contenu = SITE.mailClub.contenu;
+    return contenu.length > 1
+        ? `${contenu.slice(0, -1).join(', ')} et ${contenu[contenu.length - 1]}`
+        : contenu.join('');
+}
+
+export { SITE, decrireContenuMailClub };
