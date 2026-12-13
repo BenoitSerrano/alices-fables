@@ -7,7 +7,7 @@
 // Rejouable : met à jour la configuration par défaut du portail (ou en crée une s'il n'y en a pas).
 import Stripe from 'stripe';
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://alices-fables.vercel.app').replace(
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.alicesfables.fr').replace(
     /\/$/,
     '',
 );

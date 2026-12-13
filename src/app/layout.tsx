@@ -21,7 +21,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://alices-fables.vercel.app'),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.alicesfables.fr'),
     title: { default: `${SITE.nom} · ${SITE.accroche}`, template: `%s · ${SITE.nom}` },
     description: SITE.description,
     openGraph: { siteName: SITE.nom, locale: 'fr_FR', type: 'website' },
