@@ -41,9 +41,38 @@
 .logoPortrait {
     width: 2.2rem;
     height: 2.2rem;
-    transition: transform 0.4s ease;
+    /* Pivote depuis le bas, comme une tête qui dodeline sur son cou. */
+    transform-origin: 50% 85%;
 }
 
 .logo:hover .logoPortrait {
-    transform: rotate(-6deg) scale(1.08) !important;
+    animation: dodeline 1.1s ease-in-out;
+}
+
+/* Oscillations qui s'amortissent, avec un petit rebond au départ. */
+@keyframes dodeline {
+    0% {
+        transform: rotate(0) scale(1);
+    }
+    12% {
+        transform: rotate(-14deg) scale(1.1);
+    }
+    26% {
+        transform: rotate(11deg) scale(1.1);
+    }
+    40% {
+        transform: rotate(-8deg) scale(1.08);
+    }
+    54% {
+        transform: rotate(6deg) scale(1.06);
+    }
+    68% {
+        transform: rotate(-4deg) scale(1.04);
+    }
+    82% {
+        transform: rotate(2deg) scale(1.02);
+    }
+    100% {
+        transform: rotate(0) scale(1);
+    }
 }
