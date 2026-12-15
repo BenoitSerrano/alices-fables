@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { GrilleProduits } from '@/components/CarteProduit';
 import { Feuille, Lavis, Lune } from '@/components/Decor';
+import { PortraitClinDoeil } from '@/components/PortraitClinDoeil';
 import { listerNouveautes } from '@/lib/catalogue/catalogue';
 import { decrireContenuMailClub, SITE } from '@/lib/site';
 import styles from './page.module.css';
@@ -13,16 +14,13 @@ export default async function Accueil() {
         <>
             <section className={`conteneur ${styles.hero}`}>
                 <div className={styles.heroTexte}>
-                    <p className={styles.surtitre}>Il était une fois…</p>
                     <h1>
-                        des petites choses
-                        <br />
-                        <span className={styles.souligne}>pleines de merveilleux</span>
+                        Bienvenue dans <span className={styles.souligne}>mon univers</span>
                     </h1>
                     <p className={styles.intro}>
-                        Stickers, marque-pages et prints aquarellés à la main : châteaux dans la
-                        brume, sorcières distraites et douceurs d’automne, pour mettre un peu de
-                        conte dans vos carnets.
+                        Ici, je dessine ce que j’aime : des animaux, des forêts, des livres et
+                        quelques créatures fantastiques. Retrouvez mes illustrations sur des
+                        stickers, des marque-pages et des prints à collectionner ou à offrir.
                     </p>
                     <div className={styles.actions}>
                         <Link href="/boutique" className="bouton">
@@ -79,7 +77,7 @@ export default async function Accueil() {
                     <Lavis couleur="sable" className={styles.clubLavis} graine={11} />
                     <div className={styles.clubTexte}>
                         <p className={styles.surtitre}>Chaque mois dans votre boîte aux lettres</p>
-                        <h2 id="titre-club">L’{SITE.mailClub.nom} ✉️</h2>
+                        <h2 id="titre-club">Le {SITE.mailClub.nom} ✉️</h2>
                         <p>
                             Rejoignez le cercle des lectrices et lecteurs de fables : chaque mois,
                             une enveloppe avec {decrireContenuMailClub()} exclusifs, réservés aux
@@ -111,12 +109,14 @@ export default async function Accueil() {
                     className={styles.aliceFeuille}
                     rotation={-40}
                 />
-                <h2 id="titre-alice">Bonjour, moi c’est Alice 💐</h2>
+                <h2 id="titre-alice">
+                    Bonjour, moi c’est Alice <PortraitClinDoeil />
+                </h2>
                 <p>
-                    {/* TODO(Alice) : texte de présentation définitif. */}
-                    Je dessine, je peins et je découpe à la main chaque petite création de la
-                    boutique, depuis mon atelier en France. J’aime les contes, les après-midi
-                    pluvieux avec un chocolat chaud et les feuilles qui craquent sous les pieds.
+                    Grande amatrice de livres, de fantasy et de papeterie (évidemment), je passe une
+                    bonne partie de mon temps à dessiner et à imaginer de nouvelles collections.
+                    J’aime explorer différentes techniques, tester des idées et donner vie à des
+                    illustrations inspirées de tout ce qui nourrit mon imaginaire.
                 </p>
                 <Link href="/a-propos">Lire mon histoire →</Link>
             </section>

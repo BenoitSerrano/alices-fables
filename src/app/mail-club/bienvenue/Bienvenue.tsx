@@ -46,7 +46,7 @@ function Bienvenue() {
             <div style={{ width: '5rem', margin: '0 auto 1rem' }}>
                 <Feuille forme="erable" couleur="terracotta" rotation={-15} />
             </div>
-            <h1>Bienvenue dans l’{SITE.mailClub.nom} ! ✉️</h1>
+            <h1>Bienvenue dans le {SITE.mailClub.nom} ! ✉️</h1>
             <p>
                 Votre abonnement est bien enregistré.{' '}
                 {email && (

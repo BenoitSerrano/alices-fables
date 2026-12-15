@@ -14,7 +14,7 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.alicesfables.
 
 const PARAMETRES = {
     business_profile: {
-        headline: 'Elysian Mail Club · votre abonnement',
+        headline: 'Fables Mail Club · votre abonnement',
         privacy_policy_url: `${SITE_URL}/confidentialite`,
         terms_of_service_url: `${SITE_URL}/cgv`,
     },

@@ -26,6 +26,14 @@
     color: var(--brique);
 }
 
+.accroche {
+    max-width: 36rem;
+    font-family: var(--police-titre);
+    font-size: 1.7rem;
+    line-height: 1.2;
+    color: var(--brique);
+}
+
 .intro {
     max-width: 36rem;
     font-size: 1.15rem;
@@ -64,6 +72,7 @@
 .contenu li {
     display: grid;
     justify-items: center;
+    align-content: start;
     gap: 0.2rem;
     padding: 1.5rem 1rem;
     background: var(--papier-clair);

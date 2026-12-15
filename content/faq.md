@@ -59,9 +59,9 @@ utilisation commerciale est interdite sans mon accord écrit.
 
 ### Comment fonctionne l’abonnement ?
 
-Chaque mois, les membres de l’[Elysian Mail Club](/mail-club) reçoivent une enveloppe avec un
-print, trois stickers et un marque-page exclusifs. L’abonnement se renouvelle chaque mois à la
-date de votre inscription, livraison comprise, sans engagement.
+Chaque mois, les membres du [Fables Mail Club](/mail-club) reçoivent une enveloppe avec un print,
+un marque-page et 2 à 3 stickers exclusifs, autour d’un thème différent chaque mois. L’abonnement
+se renouvelle chaque mois à la date de votre inscription, livraison comprise, sans engagement.
 
 ### Quand vais-je recevoir ma première enveloppe ?
 

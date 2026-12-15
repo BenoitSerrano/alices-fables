@@ -1,31 +1,42 @@
 ---
-titre: Bonjour, moi c’est Alice 💐
-description: L’histoire d’Alice’s Fables, petite boutique d’illustrations aquarellées.
+titre: Bonjour, moi c’est Alice
+description: L’histoire d’Alice’s Fables, petite boutique d’illustrations.
 ---
 
-<!-- TODO(Alice) : texte définitif et photo de l’atelier. Le texte ci-dessous est un exemple. -->
+Grande amatrice de livres, de fantasy et de papeterie (évidemment), je passe une bonne partie de
+mon temps à dessiner et à imaginer de nouvelles collections. J’aime explorer différentes
+techniques, tester des idées et donner vie à des illustrations inspirées de tout ce qui nourrit mon
+imaginaire.
 
-Depuis toute petite, je remplis mes carnets de châteaux perdus dans la brume, de dragons qui
-traversent la lune et de petites sorcières un peu distraites. **Alice’s Fables**, c’est l’endroit
-où ces histoires prennent la forme de stickers, de marque-pages et de prints que vous pouvez
-glisser dans vos carnets, vos livres ou accrocher au-dessus de votre bureau.
+**Alice’s Fables**, c’est l’endroit où ces histoires prennent forme à travers des stickers, des
+marque-pages et des prints à glisser dans vos carnets, entre les pages de vos livres ou à accrocher
+au-dessus de votre bureau.
 
 ## Dans l’atelier
 
-Tout commence à l’aquarelle ou au crayon, sur un coin de table, souvent avec un chocolat chaud qui
-refroidit à côté. Chaque dessin est ensuite numérisé, imprimé, découpé et emballé à la main, ici,
-en France. Je suis artisane à plein temps : chaque commande soutient directement mon travail. 🍂
+Mes illustrations prennent vie à l’aquarelle, au crayon ou directement sur ma tablette graphique.
+Je travaille sur chaque dessin, de sa première esquisse jusqu’à son impression, puis je prépare et
+emballe vos commandes avec soin dans mon atelier, à Paris.
+
+Derrière chaque création, il y a du temps, des essais et beaucoup d’envie de donner vie à de
+nouvelles idées. En choisissant Alice’s Fables, vous soutenez directement mon travail
+d’illustratrice indépendante.
 
 ## Ce que vous trouverez ici
 
-- **Des stickers** en vinyle mat, résistants à l’eau, pour décorer carnets, gourdes et ordinateurs ;
-- **des marque-pages** pour garder votre page au cœur des contes ;
-- **des prints** de mes aquarelles, sur un beau papier texturé.
+- **Des stickers** à coller sur votre ordinateur, votre gourde, vos carnets et autres objets du
+  quotidien.
+- **Des marque-pages** pour accompagner vos lectures et retrouver facilement votre page, même après
+  avoir dévoré un chapitre de trop.
+- **Des prints** : mes illustrations imprimées sur papier, à encadrer ou à afficher pour ajouter une
+  touche de fantasy sur vos murs.
 
-## Le Mail Club
+## Le Fables Mail Club
 
-Chaque mois, les membres de l’**Elysian Mail Club** reçoivent une enveloppe avec un print, trois
-stickers et un marque-page exclusifs, introuvables ailleurs. [Découvrir le Mail Club](/mail-club)
+Chaque mois, les membres du **Fables Mail Club** reçoivent une enveloppe avec un print, un
+marque-page et 2 à 3 stickers exclusifs, introuvables ailleurs. Chaque envoi est construit autour
+d’un thème et vous permet de découvrir de nouvelles illustrations, directement dans votre boîte aux
+lettres. [Découvrir le Mail Club](/mail-club)
 
 ## On reste en contact ?
 

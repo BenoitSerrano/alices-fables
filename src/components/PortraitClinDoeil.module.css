@@ -1,0 +1,7 @@
+.portrait {
+    display: inline-block;
+    width: 1.5em;
+    height: auto;
+    margin-left: 0.15em;
+    vertical-align: middle;
+}

@@ -35,9 +35,9 @@ encaisser (choix assumé, module isolé et extractible).
 
 Les modifications apparaissent sur le site en quelques secondes (webhook), au plus tard en 1 h.
 
-## Elysian Mail Club (abonnement)
+## Fables Mail Club (abonnement)
 
-Abonnement mensuel (1 print, 3 stickers, 1 marque-page exclusifs), remplaçant Patreon.
+Abonnement mensuel (1 print, 1 marque-page, 2 à 3 stickers exclusifs), remplaçant Patreon.
 
 - **Prix** : deux prix récurrents mensuels dans Stripe sur un produit « Mail Club », avec les
   *lookup keys* `mail-club-fr` (France) et `mail-club-ue` (UE). Le site les lit au build

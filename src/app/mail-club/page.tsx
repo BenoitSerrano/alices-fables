@@ -32,11 +32,19 @@ export default async function PageMailClub() {
                 <div className={styles.heroTexte}>
                     <Lavis couleur="sable" className={styles.lavis} graine={13} />
                     <p className={styles.surtitre}>Chaque mois dans votre boîte aux lettres</p>
-                    <h1>L’{MAIL_CLUB.nom} ✉️</h1>
+                    <h1>Le {MAIL_CLUB.nom} ✉️</h1>
+                    <p className={styles.accroche}>
+                        Et si vous receviez autre chose que des factures et des publicités ?
+                    </p>
                     <p className={styles.intro}>
-                        Une enveloppe illustrée, préparée à la main par Alice, avec des créations
-                        que vous ne trouverez nulle part ailleurs : ni dans la boutique, ni sur
-                        Etsy. Un petit conte qui arrive par la poste, une fois par mois.
+                        Le {MAIL_CLUB.nom}, c’est un rendez-vous mensuel autour de l’illustration et
+                        de la papeterie. Chaque mois, je prépare une enveloppe remplie de créations
+                        exclusives, imaginées et illustrées par mes soins, avec une petite lettre à
+                        découvrir.
+                    </p>
+                    <p className={styles.intro}>
+                        De nouvelles illustrations, des surprises et un thème différent chaque mois.
+                        Le tout directement dans votre boîte aux lettres !
                     </p>
                     {tarifs.fr !== null && (
                         <p className={styles.prixAccroche}>
@@ -61,15 +69,15 @@ export default async function PageMailClub() {
             </section>
 
             <section className={styles.section} aria-labelledby="titre-contenu">
-                <h2 id="titre-contenu">Dans chaque enveloppe</h2>
+                <h2 id="titre-contenu">Dans votre enveloppe, chaque mois</h2>
                 <ul className={styles.contenu}>
                     {MAIL_CLUB.contenu.map((element) => (
-                        <li key={element}>
+                        <li key={element.titre}>
                             <span className={styles.icone} aria-hidden="true">
-                                {icone(element)}
+                                {icone(element.titre)}
                             </span>
-                            <strong>{element}</strong>
-                            <span>exclusif{element.startsWith('1 ') ? '' : 's'}</span>
+                            <strong>{element.titre}</strong>
+                            <span>{element.detail}</span>
                         </li>
                     ))}
                 </ul>

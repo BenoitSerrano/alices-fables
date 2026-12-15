@@ -133,10 +133,10 @@ suivants du Code civil).
 Pour toute réclamation, le Client contacte la Vendeuse à l’adresse
 alicesfables@gmail.com.
 
-<h2 id="abonnement-mail-club">9. Abonnement « Elysian Mail Club »</h2>
+<h2 id="abonnement-mail-club">9. Abonnement « Fables Mail Club »</h2>
 
-**Objet.** L’abonnement donne droit, chaque mois, à l’envoi d’une enveloppe contenant des
-créations exclusives (à titre indicatif : un print, trois stickers et un marque-page). Le contenu
+**Objet.** L’abonnement donne droit, chaque mois, à l’envoi d’une enveloppe contenant des créations
+exclusives (à titre indicatif : un print, un marque-page et deux à trois stickers). Le contenu
 change chaque mois ; les photographies de présentation ne sont pas contractuelles.
 
 **Prix et paiement.** Le prix mensuel, livraison comprise, est indiqué sur la page Mail Club selon
